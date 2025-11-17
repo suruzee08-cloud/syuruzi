@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <a href="index.html" class="logo">Apexion</a>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="product.html">Products</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="cart.html" class="cart-link">Cart</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="section">
+        <h2 class="section-title">Contact Us</h2>
+        <p class="section-subtitle">We'd love to hear from you</p>
+        
+        <div style="max-width: 600px; margin: 0 auto;">
+            <form action="mailto:syuruzi@connect.ite.edu.sg?subject=Message from Apexion Website" method="post" enctype="text/plain" style="display: flex; flex-direction: column; gap: 20px;">
+                
+                <div>
+                    <label for="message" style="display: block; margin-bottom: 8px; font-weight: 600;">Your Message *</label>
+                    <textarea id="message" name="message" rows="8" required placeholder="Type your message here..." style="width: 100%; padding: 12px; border: 1px solid #d2d2d7; border-radius: 8px; font-size: 16px; resize: vertical;"></textarea>
+                </div>
+                
+                <button type="submit" class="buy-button" style="margin-top: 10px;">Send Message</button>
+                
+                <p style="font-size: 14px; color: #86868b; text-align: center;">
+                    Clicking "Send Message" will open your email client to send the message.
+                </p>
+            </form>
+        </div>
+
+        <div style="margin-top: 80px; max-width: 600px; margin-left: auto; margin-right: auto;">
+            <h3 style="text-align: center; margin-bottom: 20px;">Contact Information</h3>
+            <table style="width: 100%; border-collapse: collapse; font-size: 16px;">
+                <tr style="background: var(--accent-color);">
+                    <th style="text-align: left; padding: 12px; border-bottom: 1px solid #d2d2d7; color: white;">Type</th>
+                    <th style="text-align: left; padding: 12px; border-bottom: 1px solid #d2d2d7; color: white;">Details</th>
+                </tr>
+                <tr>
+                    <td style="padding: 12px; border-bottom: 1px solid #d2d2d7;">Email</td>
+                    <td style="padding: 12px; border-bottom: 1px solid #d2d2d7;">
+                        <a href="mailto:syuruzi@connect.ite.edu.sg" style="color: #0071e3; text-decoration: none;">syuruzi@connect.ite.edu.sg</a>
+                    </td>
+                </tr>
+                <tr>
+                    <td style="padding: 12px; border-bottom: 1px solid #d2d2d7;">Phone</td>
+                    <td style="padding: 12px; border-bottom: 1px solid #d2d2d7;">+65 1029 2380</td>
+                </tr>
+                <tr>
+                    <td style="padding: 12px;">Address</td>
+                    <td style="padding: 12px;">1 Kallang Avenue 339406</td>
+                </tr>
+            </table>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 Apexion. All rights reserved.</p>
+        <p>Contact us: <a href="mailto:syuruzi@connect.ite.edu.sg" style="color: rgba(255,255,255,0.7); text-decoration: none;">syuruzi@connect.ite.edu.sg</a></p>
+    </footer>
+</body>
+</html>
